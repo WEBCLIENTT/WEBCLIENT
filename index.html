@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>WebSMP Client</title>
+<meta name="claude:search" content="Website zum WebSMP Client für Minecraft. Zeigt die Server-Adresse zum Kopieren, die geplanten Client-Funktionen und den Stand des Downloads. Dunkles oder helles Blockdesign.">
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Figtree:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9ecfa;--fg:#17132e;--card:#fff;--accent:#5b35d5;--on:#fff;--grass:#2f7d4a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#151030;--fg:#ece9ff;--card:#221a4a;--accent:#a98bff;--on:#151030;--grass:#6fd08c}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#151030;--fg:#ece9ff;--card:#221a4a;--accent:#a98bff;--on:#151030;--grass:#6fd08c}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 17px/1.6 Figtree,system-ui,sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px}
+h1,h2{font-family:'Jersey 10',monospace;font-weight:400;line-height:1;margin:0}
+h1{font-size:clamp(64px,18vw,150px)}
+h2{font-size:42px;margin:56px 0 12px}
+button{font:700 17px Figtree,system-ui,sans-serif;border:0;padding:14px 22px;background:var(--accent);color:var(--on);box-shadow:5px 5px 0 var(--grass);cursor:pointer}
+button:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
+button:disabled{opacity:.55;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:18px;margin-top:24px}
+dl{margin:0;background:var(--card);padding:8px 22px;border-left:8px solid var(--grass)}
+dt{font-weight:700;margin-top:14px}
+dd{margin:0 0 14px}
+</style>
+</head>
+<body>
+<main>
+<h1>WebSMP</h1>
+<p>Der eigene Minecraft-Client für unseren SMP.</p>
+<div class="row">
+<button id="ip">websmp.de kopieren</button>
+<button disabled>Download kommt bald</button>
+</div>
+<h2>Das soll der Client können</h2>
+<dl>
+<dt>Eigenes Hauptmenü</dt><dd>Mit einem Klick auf den Server.</dd>
+<dt>Anzeigen im Spiel</dt><dd>FPS, Ping, Tasten und Rüstung.</dd>
+<dt>Zoom</dt><dd>Auf Tastendruck.</dd>
+<dt>Mod-Menü</dt><dd>Alles einzeln an- und ausschalten.</dd>
+</dl>
+<h2>So spielst du mit</h2>
+<p>Öffne Minecraft, wähle Mehrspieler und füge <strong>websmp.de</strong> als Server hinzu.</p>
+</main>
+<script>
+document.getElementById('ip').onclick=async function(){
+  try{await navigator.clipboard.writeText('websmp.de');this.textContent='Kopiert'}
+  catch(e){this.textContent='Adresse: websmp.de'}
+};
+</script>
+</body>
+</html>
