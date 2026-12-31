@@ -1,0 +1,8 @@
+name: SpawnerShop
+version: 1.0
+main: de.websmp.spawnershop.SpawnerShop
+api-version: '1.21'
+softdepend: [WebSMPWorth]
+commands:
+  spawners:
+    description: Oeffnet den Spawner Shop
